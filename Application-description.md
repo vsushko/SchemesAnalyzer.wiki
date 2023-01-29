@@ -1,8 +1,8 @@
 **SchemesAnalyzer** is a tool for analyzing XSD schema sets. This tool does not require the presence of the Internet, which is suitable for those users who work on the intranet.
 
 SchemesAnalyzer has a pretty simple user interface where you should:
-1. Click the `Select` button for choose folder1.
-2. Click on another `Select` for choose folder2.
+1. Click the `Select` button to choose folder1.
+2. Click on another `Select` to choose folder2.
 3. Click on the `Compare` button to start the process of comparing XSD schema sets.
 
 ![Application screenshot](https://github.com/vsushko/SchemesAnalyzer/blob/master/screenshots/img1.png)
