@@ -1,0 +1,1 @@
+**SchemesAnalyzer** is a tool for analyzing XSD schema sets. This tool does not require the presence of the Internet, which is suitable for those users who work on the intranet.
