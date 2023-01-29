@@ -69,3 +69,5 @@ The following checks on elements are in count:
 * Schema particles are covered (a local element declaration or reference to a global element declaration (element), a compositor (sequence, choice, or all), a reference to a named content model group (group), or an element wildcard (any))
 * * adding or removing elements
 * * sequences elements comparison (with analyzing of Choice elements)
+
+The result of the program is displayed under the `Compare` and `Reset` buttons, see the screenshot above.
